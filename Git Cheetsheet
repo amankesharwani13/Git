@@ -1,0 +1,30 @@
+git init – Initialize a new Git repository.
+git clone <url> – Copy a remote repository locally.
+git status – Check the status of your working directory.
+git add <file> – Stage a file for commit.
+git add . – Stage all changed files.
+git commit -m "message" – Commit staged changes with a message.
+git push – Upload local commits to the remote repository.
+git pull – Download and merge changes from the remote.
+git fetch – Fetch changes without merging.
+git branch – List all branches.
+git branch <name> – Create a new branch.
+git checkout <name> – Switch to another branch.
+git checkout -b <name> – Create and switch to a new branch.
+git merge <branch> – Merge another branch into the current one.
+git branch -d <name> – Delete a branch.
+git log – View commit history.
+git log --oneline – View compact commit history.
+git diff – Show unstaged changes.
+git diff --staged – Show staged changes.
+git restore <file> – Discard changes in a file.
+git restore --staged <file> – Unstage a file.
+git reset HEAD~1 – Undo last commit but keep changes.
+git reset --hard HEAD~1 – Undo last commit and discard changes.
+git remote -v – View connected remotes.
+git remote add origin <url> – Add a new remote.
+git push -u origin main – Push and set upstream branch.
+git stash – Temporarily save changes.
+git stash list – View saved stashes.
+git stash apply – Reapply the last stash.
+git stash pop – Reapply and remove the last stash.
